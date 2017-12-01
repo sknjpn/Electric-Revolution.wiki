@@ -1,1 +1,1 @@
-APIの解説
+# [MachineAPI](https://github.com/sknjpn/Electric-Revolution/wiki/MachineAPI)
