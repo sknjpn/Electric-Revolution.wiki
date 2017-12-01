@@ -1,3 +1,4 @@
+* [Home](https://github.com/SKN-JP/Electric-Revolution/wiki)
 * [開発版ダウンロード](https://github.com/SKN-JP/Electric-Revolution/wiki/%E3%83%80%E3%82%A6%E3%83%B3%E3%83%AD%E3%83%BC%E3%83%89)
 * [バグ報告＆要望場所](https://github.com/SKN-JP/Electric-Revolution/issues)
 * [遊び方](https://github.com/SKN-JP/Electric-Revolution/wiki/%E9%81%8A%E3%81%B3%E6%96%B9)
